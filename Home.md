@@ -1,7 +1,7 @@
 Welcome to the Golfio wiki!
 
 # Before using Golfio
-- Create a simple canvas and load a file.js
+- [Create a simple canvas and load a file.js](https://github.com/kaxyum/Golfio/wiki/Create-a-simple-canvas-and-load-a-file.js)
 - Add a font-family for the texts
 - Start the engine
 
