@@ -20,3 +20,10 @@ Welcome to the Golfio wiki!
 - Play a sound
 
 # Key
+- Execute code when you pressed a specific key
+
+# Button
+- Create a button and execute a code when you clicked on it
+
+> thanks to use Golfio,
+> good luck and happy programming
