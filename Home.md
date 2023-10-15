@@ -8,13 +8,13 @@ Welcome to the Golfio wiki!
 # Text
 - [Add a text](https://github.com/kaxyum/Golfio/wiki/Add-a-text)
 - [Remove a text](https://github.com/kaxyum/Golfio/wiki/Remove-a-text)
-- Generate numbers
-- Generate letters
+- [Generate numbers](https://github.com/kaxyum/Golfio/wiki/Generate-numbers)
+- [Generate letters](https://github.com/kaxyum/Golfio/wiki/Generate-letters)
 
 # Sprite
-- Add a sprite
-- Remove a sprite
-- Create a file for the sprite
+- [Add a sprite](https://github.com/kaxyum/Golfio/wiki/Add-a-sprite)
+- [Remove a sprite](https://github.com/kaxyum/Golfio/wiki/Remove-a-sprite)
+- [Create a file for the sprite](https://github.com/kaxyum/Golfio/wiki/Create-a-file-for-the-sprite)
 
 # Sound
 - Play a sound
