@@ -2,12 +2,12 @@ Welcome to the Golfio wiki!
 
 # Before using Golfio
 - [Create a simple canvas and load a file.js](https://github.com/kaxyum/Golfio/wiki/Create-a-simple-canvas-and-load-a-file.js)
-- Add a font-family for the texts
-- Start the engine
+- [Add a font-family for the texts](https://github.com/kaxyum/Golfio/wiki/Add-a-font%E2%80%90family-for-the-texts)
+- [Start the engine](https://github.com/kaxyum/Golfio/wiki/Start-the-engine)
 
 # Text
-- Add a text
-- Remove a text
+- [Add a text](https://github.com/kaxyum/Golfio/wiki/Add-a-text)
+- [Remove a text](https://github.com/kaxyum/Golfio/wiki/Remove-a-text)
 - Generate numbers
 - Generate letters
 
