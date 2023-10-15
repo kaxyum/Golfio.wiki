@@ -17,13 +17,13 @@ Welcome to the Golfio wiki!
 - [Create a file for the sprite](https://github.com/kaxyum/Golfio/wiki/Create-a-file-for-the-sprite)
 
 # Sound
-- Play a sound
+- [Play a sound](https://github.com/kaxyum/Golfio/wiki/Play-a-sound)
 
 # Key
-- Execute code when you pressed a specific key
+- [Execute code when you pressed a specific key](https://github.com/kaxyum/Golfio/wiki/Execute-code-when-you-pressed-a-specific-key)
 
 # Button
-- Create a button and execute a code when you clicked on it
+- [Create a button and execute a code when you clicked on it](https://github.com/kaxyum/Golfio/wiki/Create-a-button-and-execute-a-code-when-you-clicked-on-it)
 
 > thanks to use Golfio,
 > good luck and happy programming
